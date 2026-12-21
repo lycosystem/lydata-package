@@ -9,6 +9,14 @@ All notable changes to this project will be documented in this file.
 - Add new model `TumorAlgo` to store automatically derived, midline-related features of the primary tumor. Fixes [lydata-package#13].
 - Allow TNM edition 9 in `tnm_edition`
 
+### 🐛 Bug Fixes
+
+- Fix `TypeError` in dtype casting with newer pydantic versions
+
+### 📚 Documentation
+
+- Update README examples to new data format
+
 ### 🧪 Testing
 
 - Add tests for `TumorAlgo`
