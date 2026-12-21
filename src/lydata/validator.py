@@ -112,10 +112,11 @@ def _get_field_annotations(
     """
     annotations = {}
     for field_name, field_info in model.model_fields.items():
-        if issubclass(field_info.annotation, BaseModel):
-            annotations[field_name] = _get_field_annotations(field_info.annotation)
+        annotation = field_info.annotation
+        if isinstance(annotation, type) and issubclass(annotation, BaseModel):
+            annotations[field_name] = _get_field_annotations(annotation)
         else:
-            annotations[field_name] = field_info.annotation
+            annotations[field_name] = annotation
 
     return annotations
 

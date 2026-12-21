@@ -333,7 +333,11 @@ def available_datasets(
      '2021-usz-oropharynx',
      '2023-clb-multisite',
      '2023-isb-multisite',
-     '2025-hvh-oropharynx']
+     '2025-hvh-oropharynx',
+     '2025-ksa-oral-cavity',
+     '2025-ukf-hypopharynx',
+     '2025-umcg-hypopharynx-larynx',
+     '2025-usz-hypopharynx-larynx']
     >>> avail_gen = available_datasets(
     ...     repo_name="lycosystem/lydata.private",
     ...     ref="2025-umcg-hypopharynx-larynx",
